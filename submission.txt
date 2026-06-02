@@ -1,0 +1,25 @@
+Nama: Muhammad Dafa Alvian Ramadhani
+
+Project:
+ETL Pipeline Fashion Studio
+
+Link Google Sheets:
+https://docs.google.com/spreadsheets/d/1aOCySB8L7-O5YM0kaoEH-yv8jhMhu3j-neOieqAChKs/edit?gid=0#gid=0
+
+Coverage Testing:
+89%
+
+Command Testing:
+pytest --cov=utils tests/
+
+Output ETL:
+1. CSV
+2. Google Sheets
+3. PostgreSQL
+
+Teknologi:
+- Python
+- Pandas
+- SQLAlchemy
+- Google Sheets API
+- Pytest
